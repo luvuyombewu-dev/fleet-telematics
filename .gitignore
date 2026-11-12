@@ -1,7 +1,28 @@
-# Environment variables
+# Environment files and secrets (all directories)
+.env
+.env.*
+!.env.example
 **/.env
 **/.env.*
-!.env.example
+!**/.env.example
+docker.env
+**/docker.env
+
+# Local application configuration
+application-local.properties
+**/application-local.properties
+application-local.yml
+**/application-local.yml
+application-local.yaml
+**/application-local.yaml
+
+# Private keys and keystores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 
 # Java / Maven
 backend/target/
@@ -21,6 +42,3 @@ Thumbs.db
 
 # Logs
 *.log
-
-# Local environment configuration and secrets
-/backend/.env
